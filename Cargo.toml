@@ -1,0 +1,12 @@
+[package]
+authors     = ["Federico Hoerth <memparanoid@gmail.com>"]
+description = "Placeholder"
+edition     = "2024"
+license     = "MIT OR Apache-2.0"
+name        = "stygia"
+readme      = "README.md"
+repository  = "https://github.com/memparanoid/stygia"
+version     = "0.0.0"
+
+[lib]
+path = "src/lib.rs"
